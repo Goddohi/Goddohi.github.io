@@ -1,0 +1,69 @@
+# 키는 앱 주소와 글의 app_id에 공통으로 쓰는 영문 식별자입니다.
+# 홈에는 이 파일에 적은 순서대로 표시됩니다. 버전은 문자열로 유지하세요.
+duty-setter:
+  name: DutySetter(근무표)
+  store_name: Duty Setter_Dohi
+  platform: Windows 프로그램
+  category: 업무
+  updated: "2026-12-29"
+  version: "2.2.0"
+  summary: "팀원별로 가능한 요일을 반영해 한 달 근무표를 만드세요."
+  icon: /assets/duty-setter/icon.png
+  download: "https://apps.microsoft.com/detail/9P7GSZW5NV80"
+  notice: "심사와 게시가 끝나기 전에는 Store 제품 페이지가 열리지 않을 수 있어요."
+  links:
+    home: { label: "DutySetter(근무표) 홈페이지", url: "https://goddohi.github.io/duty-setter/" }
+    help: { label: "사용 도움말", url: "https://goddohi.github.io/duty-setter/support/" }
+    privacy: { label: "개인정보 처리방침", url: "https://goddohi.github.io/duty-setter/privacy/" }
+  features:
+    - "근무 가능한 요일과 고정 담당자를 등록하고, 평일·토요일·휴일별 필요 인원을 정해 초안을 만듭니다."
+    - "약속한 근무 칸을 확정한 뒤 나머지만 다시 배정합니다. 바뀌는 칸 수와 다음 달 차례를 저장 전에 비교할 수 있어요."
+    - "빈칸과 휴식 규칙 위반을 확인하고 사람별 근무 횟수와 실제 근무일을 비교합니다."
+    - "달력형과 사람별 시트를 한 엑셀 파일로 저장하거나, 인쇄 미리보기에서 PDF로 내보냅니다."
+  screens:
+    - src: /assets/duty-setter/01-calendar.png
+      caption: "가상 명단으로 만든 월별 달력과 사람별 근무 횟수"
+    - src: /assets/duty-setter/02-availability.png
+      caption: "요일별 근무 가능 여부 설정"
+      viewer_only: true
+    - src: /assets/duty-setter/03-list.png
+      caption: "날짜별 담당자와 근무 횟수를 보여 주는 목록"
+      viewer_only: true
+    - src: /assets/duty-setter/04-counts.png
+      caption: "한 사람의 배정 횟수와 실제 근무일을 함께 보는 화면"
+    - src: /assets/duty-setter/05-print.png
+      caption: "월별 근무표 인쇄 미리보기"
+      viewer_only: true
+
+file-renamer:
+  name: File Renamer
+  store_name: File Renamer_Dohi
+  platform: Windows 프로그램
+  category: 도구
+  updated: "2026-11-18"
+  version: "1.0.2.0"
+  summary: "여러 파일의 이름을 미리 확인하고 한 번에 바꾸세요."
+  icon: /assets/file-renamer/icon.png
+  download: "https://apps.microsoft.com/detail/9PF0VRZBLG81"
+  links:
+    demo: { label: "File Renamer 홈페이지", url: "/file-renamer/" }
+    help: { label: "사용 도움말", url: "/file-renamer/support/" }
+    privacy: { label: "개인정보 처리방침", url: "/file-renamer/privacy/" }
+    tistory: { label: "티스토리 원문", url: "https://dohi-blog.tistory.com/369", post_only: true }
+    source: { label: "GitHub 소스 코드", url: "https://github.com/Goddohi/file-renamer-tool", post_only: true }
+  features:
+    - "파일이나 폴더를 끌어다 놓고 여러 파일에 공통으로 들어간 문구를 찾아 바꾸거나 지웁니다."
+    - "템플릿으로 날짜를 붙이고, 목록 순서대로 번호를 매기거나 영문 대소문자를 정리합니다."
+    - "확장자는 유지하면서 바뀌는 글자와 이름 충돌을 적용 전에 확인합니다."
+    - "앱을 닫기 전에는 마지막 이름 변경을 한 번 되돌릴 수 있어요."
+  screens:
+    - src: /assets/file-renamer/01-replace.png
+      caption: "예시 파일 네 개에서 ‘초안’을 ‘완료’로 바꾸는 미리보기"
+    - src: /assets/file-renamer/02-sequence.png
+      caption: "목록 순서대로 업무문서_001부터 번호를 붙인 결과"
+    - src: /file-renamer/screenshots/03-template.png
+      caption: "날짜와 원래 파일명을 조합한 템플릿"
+      viewer_only: true
+    - src: /file-renamer/screenshots/04-conflict.png
+      caption: "이름이 중복된 파일 확인"
+      viewer_only: true

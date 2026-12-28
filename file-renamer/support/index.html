@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="사용 도움말 · 문의 — File Renamer by Dohi">
+<title>사용 도움말 · 문의 | File Renamer</title>
+<link rel="icon" href="/assets/favicon-32.png" type="image/png">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/assets/theme.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="/assets/viewer.css">
+<script src="/assets/viewer.js" defer></script>
+</head>
+<body>
+<header>
+<nav class="wrap" aria-label="File Renamer 메뉴">
+  <a class="back" href="/">← 앱 모음</a>
+  <a class="brand" href="/file-renamer/"><img class="app-icon" src="/assets/file-renamer/icon.png" alt="" width="32" height="32">File Renamer</a>
+  <a href="/file-renamer/support/" aria-current="page">사용 도움말 · 문의</a>
+  <a href="/file-renamer/privacy/">개인정보 안내</a>
+</nav>
+</header>
+<main class="wrap">
+<div class="eyebrow">SUPPORT · 사용 도움말</div>
+<h1>파일 정리, 한 단계씩.</h1>
+<p class="lead">예시 파일로 먼저 연습하고, 오른쪽의 새 이름을 확인한 뒤 적용하세요.</p>
+<div class="flow" aria-label="사용 순서">
+<div class="node"><b>1. 파일 추가</b><span>파일 선택 또는 끌어 놓기</span></div><span class="arrow">→</span>
+<div class="node"><b>2. 변경 방식</b><span>바꾸기 · 템플릿 · 대소문자 · 순번</span></div><span class="arrow">→</span>
+<div class="node"><b>3. 미리보기</b><span>새 이름과 충돌 표시 확인</span></div><span class="arrow">→</span>
+<div class="node"><b>4. 적용</b><span>필요하면 마지막 작업 되돌리기</span></div></div>
+<h2>처음 사용하는 방법</h2>
+<ol>
+<li>Windows에서 <strong>File Renamer</strong>를 실행합니다.</li>
+<li><strong>파일 추가</strong>로 시험용 파일을 선택합니다. 파일이나 폴더를 앱 안으로 끌어 놓아도 됩니다. 폴더를 넣으면 바로 아래 파일만 추가되며 하위 폴더는 재귀적으로 읽지 않습니다.</li>
+<li><strong>찾아 바꾸기</strong>에서 찾을 글자에 <code>초안</code>, 바꿀 글자에 <code>완료</code>를 입력합니다.</li>
+<li>오른쪽의 현재 이름과 새 이름을 비교합니다. ‘이름 중복’이나 오류 표시가 있으면 입력을 고칩니다.</li>
+<li>오른쪽 아래 <strong>이름 바꾸기</strong> 버튼을 누릅니다. 탐색기에서도 이름이 바뀌었는지 확인합니다.</li>
+<li>바로 전 작업을 취소하려면 앱을 닫기 전에 <strong>되돌리기</strong>를 누릅니다. 되돌리기는 영구 백업이나 여러 단계 이력이 아닙니다.</li>
+</ol>
+<figure><a href="../screenshots/01-replace.png"><img width="1920" height="1032" src="../screenshots/01-replace.png" alt="찾아 바꾸기: 변경 전후를 비교하며 여러 파일의 공통 문구를 한 번에 바꿉니다." loading="eager"></a>
+<figcaption>1. 변경 전후를 비교하며 여러 파일의 공통 문구를 한 번에 바꿉니다. 실제 앱 1.0.2.0 · 가상 예시 파일</figcaption></figure>
+<h2>기능별 참고</h2>
+<div class="grid">
+<div class="card">
+<h3>템플릿</h3>
+<p><code>{날짜}_{파일명}</code>은 오늘 날짜와 원래 파일명을 조합합니다. 회사명·이름 변수는 설정에서 입력한 값을 사용합니다. 확장자는 별도로 보존되므로 템플릿에 다시 넣지 마세요.</p></div>
+<div class="card">
+<h3>순번</h3>
+<p>기본 이름 <code>업무문서</code>, 시작 번호 <code>1</code>, 자릿수 <code>3</code>, 구분자 <code>_</code>를 선택하면 업무문서_001부터 번호를 붙입니다. 목록 순서를 확인하세요.</p></div></div>
+<h2>문제가 생겼을 때</h2>
+<details>
+<summary>적용 버튼을 누를 수 없어요.</summary>
+<p>실제로 바뀌는 파일이 있는지, 이름 중복이나 사용할 수 없는 문자가 없는지 확인하세요. 충돌이 있으면 먼저 규칙을 수정합니다.</p>
+</details>
+<details>
+<summary>파일 이름을 바꾸지 못했어요.</summary>
+<p>오류에 표시된 파일을 다른 프로그램이 사용 중인지, 해당 폴더에 쓰기 권한이 있는지 확인하세요. 일부 실패가 나면 성공한 파일과 실패한 파일을 구분해 확인하세요. 관리자 실행을 기본 해결책으로 사용하지 마세요.</p>
+</details>
+<details>
+<summary>되돌리기가 안 돼요.</summary>
+<p>되돌리기는 현재 실행 중 마지막 이름 변경 작업에 한정됩니다. 앱을 닫았거나 외부에서 파일을 이동·수정했다면 복원이 불가능하거나 일부 실패할 수 있습니다. 중요한 파일은 별도 복사본으로 작업하세요.</p>
+</details>
+<details>
+<summary>개인정보가 전송되나요?</summary>
+<p>현재 앱은 선택한 파일명·경로와 설정을 PC에서 처리하며 개발자 서버로 전송하는 기능이 없습니다. 저장하는 설정과 문의 시 주의할 점은 <a href="/file-renamer/privacy/">개인정보 안내</a>에 설명되어 있습니다.</p>
+</details>
+<h2>개발자에게 문의</h2>
+<p>운영자: <strong>Dohi</strong></p>
+<p>아래 항목을 포함하면 문제를 확인하는 데 도움이 됩니다. 실제 문서나 민감한 정보 대신 가상 파일명으로 예시를 적어 주세요.</p>
+<pre>제목: [File Renamer] 문의 요약
+앱 버전: 1.0.2.0
+Windows 버전:
+사용한 변경 방식:
+따라 한 순서:
+기대한 결과 / 실제 결과:
+화면에 표시된 오류 문구:</pre>
+<p class="muted">GitHub 이슈는 공개됩니다. 실명, 연락처, 개인 폴더 경로가 보이는 화면은 올리지 마세요.</p><a class="btn primary" href="https://github.com/Goddohi/file-renamer-tool/issues">GitHub에서 문의하기</a>
+</main>
+<footer class="wrap">File Renamer · Dohi · 2026-11-18 · <a href="https://github.com/Goddohi/file-renamer-tool/issues">GitHub에서 문의하기</a></footer>
+</body>
+</html>

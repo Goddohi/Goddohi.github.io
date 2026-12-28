@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="개인정보 처리 안내 — File Renamer by Dohi">
+<title>개인정보 처리 안내 | File Renamer</title>
+<link rel="icon" href="/assets/favicon-32.png" type="image/png">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/assets/theme.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav class="wrap" aria-label="File Renamer 메뉴">
+  <a class="back" href="/">← 앱 모음</a>
+  <a class="brand" href="/file-renamer/"><img class="app-icon" src="/assets/file-renamer/icon.png" alt="" width="32" height="32">File Renamer</a>
+  <a href="/file-renamer/support/">사용 도움말 · 문의</a>
+  <a href="/file-renamer/privacy/" aria-current="page">개인정보 안내</a>
+</nav>
+</header>
+<main class="wrap">
+<div class="eyebrow">PRIVACY · 개인정보 처리 안내</div>
+<h1>내 파일은 내 PC에서.</h1>
+<p class="lead">File Renamer_Dohi가 어떤 정보를 다루는지, 어디에 저장하는지 설명합니다.</p>
+<p class="muted">운영자: Dohi · 앱 안내 적용일: 2026-11-18 · 웹사이트 안내 수정일: 2026-12-29 · 적용 대상: File Renamer 1.0.2.0</p>
+<div class="note"><strong>앱에서 선택한 파일과 이름 변경 설정은 PC에서 처리됩니다.</strong><br>현재 앱에는 회원가입, 광고, 자체 사용 분석 또는 원격 오류 수집 기능이 없으며, 파일이나 설정을 개발자 서버로 보내는 기능이 없습니다.</div>
+<h2>1. 앱이 처리하는 정보와 목적</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>정보</th><th>사용 목적</th><th>처리·보관 위치</th></tr>
+</thead>
+<tbody>
+<tr><td>사용자가 선택한 파일의 이름·경로, 존재 여부</td><td>목록 표시, 변경 미리보기, 중복 확인, 이름 변경, 마지막 작업 되돌리기</td><td>PC의 앱 실행 메모리. 파일 목록과 되돌리기 기록을 별도의 이력 파일로 저장하지 않습니다.</td></tr>
+<tr><td>회사명·이름, 날짜 형식, 화면 모드</td><td>파일명 템플릿과 화면 설정</td><td>PC의 로컬 설정 파일</td></tr>
+<tr><td>최근 변경 방식, 찾을/바꿀 글자, 정규식 여부, 템플릿, 대소문자 방식, 순번 설정</td><td>다음 실행 시 입력값 복원</td><td>PC의 로컬 설정 파일</td></tr>
+</tbody>
+</table></div>
+<p>이름 변경을 위해 파일 본문의 내용을 분석하거나 편집하지 않습니다. 실제 파일 이름은 사용자가 적용한 결과로 파일 시스템에 남습니다. 회사명과 이름은 사용자가 선택하여 입력하는 값이며 계정을 만들기 위한 필수 정보가 아닙니다.</p>
+<h2>2. 외부 전송과 제공</h2>
+<p>현재 앱에는 파일명·경로·설정값을 개발자나 광고·분석 서비스에 전송하는 기능이 없습니다. 앱에 외부 분석 SDK나 자체 클라우드 동기화 기능도 포함되어 있지 않습니다.</p>
+<p>사용자가 OneDrive 등 동기화 폴더에서 파일 이름을 바꾸면 해당 동기화 서비스가 변경을 반영할 수 있습니다. 이는 사용자가 이용하는 서비스의 설정과 정책에 따릅니다.</p>
+<h2>3. 보관과 삭제</h2>
+<ul>
+<li>선택 파일 목록과 마지막 작업의 되돌리기 기록은 앱을 종료하면 사라집니다. 이미 바뀐 실제 파일 이름은 앱을 닫아도 유지됩니다.</li>
+<li>설정값은 다음 실행에서도 쓸 수 있도록 PC에 보관됩니다. 회사명·이름은 <strong>설정</strong>에서 비우고 <strong>확인</strong>을 누르세요. 최근 입력값은 각 변경 방식의 입력란에서 수정한 후 앱을 종료하면 새 값으로 저장됩니다.</li>
+<li>설정 파일의 코드상 위치는 <code>%AppData%\FileRenamer\settings.json</code>입니다. MSIX 설치 환경에서는 Windows가 저장 위치를 가상화할 수 있습니다. 전체 설정 제거가 필요하면 아래 문의 링크에서 방법을 문의하세요.</li>
+<li>개발자는 사용자의 PC에 저장된 파일이나 설정을 원격으로 열람·삭제할 수 없습니다.</li>
+</ul>
+<h2>4. 문의할 때 주의할 점</h2>
+<p><a href="https://github.com/Goddohi/file-renamer-tool/issues">GitHub에서 문의하기</a>를 선택하면 File Renamer의 공개 이슈 목록으로 이동합니다. 글을 등록하면 GitHub 사용자 이름과 작성 내용, 첨부한 파일이 공개됩니다. 문의에는 가상 파일명을 사용하고 실명, 연락처, 비밀번호, 인증 코드, 고객 문서 또는 개인 경로가 담긴 화면을 올리지 마세요.</p>
+<p>기존에 운영자에게 직접 보낸 문의의 발신 주소, 본문과 첨부파일은 문의 대응에 사용합니다. 처리가 끝나면 법령상 보관 의무가 있는 경우를 제외하고 불필요한 정보를 삭제합니다. 열람·정정·삭제를 문의할 때도 공개 글에 개인정보를 적지 마세요.</p>
+<h2>5. Store 및 안내 웹사이트</h2>
+<p>Microsoft Store의 설치·구매·진단 등 플랫폼 처리는 <a href="https://privacy.microsoft.com/privacystatement">Microsoft 개인정보처리방침</a>에 따릅니다.</p>
+<p>이 안내 웹사이트에는 운영자가 추가한 분석 스크립트, 광고, 회원가입 또는 파일 업로드 양식이 없습니다. 사이트 제공 플랫폼은 페이지 전달·보안을 위해 IP 주소나 요청 정보 등 기술 정보를 처리할 수 있습니다. GitHub Pages 방문과 GitHub 이슈 이용에 관한 자세한 내용은 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 처리방침</a>에서 확인할 수 있습니다.</p>
+<h2>6. 변경 및 문의</h2>
+<p>데이터 처리 방식이 바뀌면 이 페이지의 내용과 적용일을 갱신합니다. 운영자 Dohi에게 개인정보 관련 문의를 보내실 수 있습니다.</p>
+<p><a href="https://github.com/Goddohi/file-renamer-tool/issues">GitHub에서 문의하기</a></p>
+</main>
+<footer class="wrap">File Renamer · Dohi · 2026-11-18 · <a href="https://github.com/Goddohi/file-renamer-tool/issues">GitHub에서 문의하기</a></footer>
+</body>
+</html>
