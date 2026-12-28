@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% assign product = site.data.apps[page.app_id] %}
+<article class="article">
+  {% if product %}<a class="post-app" href="{{ '/apps/' | append: page.app_id | append: '/' | relative_url }}"><img class="app-icon" src="{{ product.icon | relative_url }}" width="30" height="30" alt="">{{ product.name | escape }} 자세히 <span aria-hidden="true">→</span></a>{% endif %}
+  <header>
+    <div class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y. %m. %d" }}</time><span>{{ site.author }}</span></div>
+    <h1>{{ page.title | escape }}</h1>
+  </header>
+  <div class="prose">{{ content }}</div>
+  <a class="back" href="{{ '/news/' | relative_url }}">← 출시·업데이트 소식</a>
+</article>

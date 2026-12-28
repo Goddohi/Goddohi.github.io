@@ -1,0 +1,24 @@
+title: Dohi
+description: "Dohi가 만든 Windows 앱과 출시·업데이트 소식을 모아 봅니다."
+url: "https://goddohi.github.io"
+baseurl: ""
+lang: ko-KR
+timezone: Asia/Seoul
+author: Dohi
+logo: /assets/icon-512.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/icon-512.png
+repository: Goddohi/Goddohi.github.io
+permalink: /posts/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

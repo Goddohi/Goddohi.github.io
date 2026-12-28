@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  {% if page.layout == 'app' %}
+  {% assign product = site.data.apps[page.app_id] %}
+  <title>{{ product.name | escape }} · {{ site.title | escape }}</title>
+  <meta name="description" content="{{ product.summary | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ product.name | escape }}">
+  <meta property="og:description" content="{{ product.summary | escape }}">
+  <meta property="og:image" content="{{ product.screens.first.src | absolute_url }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% else %}{% seo %}{% endif %}
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/theme.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="Dohi RSS" href="{{ '/rss.xml' | absolute_url }}">
+  {% feed_meta %}
+  {% if page.url == '/' or page.layout == 'post' or page.layout == 'app' %}
+  <link rel="stylesheet" href="{{ '/assets/viewer.css' | relative_url }}">
+  <script src="{{ '/assets/viewer.js' | relative_url }}" defer></script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="bar wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Dohi 홈"><img class="avatar" src="{{ '/assets/apple-touch-icon.png' | relative_url }}" alt="" width="36" height="36">Dohi</a>
+    <nav aria-label="사이트 메뉴">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.layout == 'app' %} aria-current="page"{% endif %}>앱</a>
+      <a href="{{ '/news/' | relative_url }}"{% if page.url == '/news/' or page.layout == 'post' %} aria-current="page"{% endif %}>소식</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>소개</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">{{ content }}</main>
+  <footer class="wrap"><span>© {{ site.time | date: "%Y" }} Dohi</span><a href="{{ '/rss.xml' | relative_url }}">RSS 구독</a></footer>
+</body>
+</html>

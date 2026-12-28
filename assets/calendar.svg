@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" fill="none">
+  <rect width="560" height="380" fill="#dbf1e8"/>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.1" fill="#40917c" opacity=".27"/></pattern>
+    <g id="week" stroke="#c6d9d2" stroke-width="2.5" stroke-linecap="round"><path d="M0 0h24m17 0h24m17 0h24m17 0h24m17 0h24m17 0h24m17 0h24"/></g>
+    <g id="spark"><path d="M0-18Q1-1 15 0Q1 1 0 18Q-1 1-15 0Q-1-1 0-18Z" fill="#0c816c"/></g>
+  </defs>
+  <rect width="560" height="380" fill="url(#dots)"/>
+  <path d="M84 278c-62-22-42-89 6-59s-28 109 29 121c44 9 75-28 71-73" stroke="#62ad96" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <g transform="rotate(-7 280 195)">
+    <rect x="121" y="90" width="324" height="227" rx="21" fill="#69a897"/>
+    <rect x="114" y="80" width="324" height="227" rx="21" fill="#fbfcf5" stroke="#1b584a" stroke-width="3"/>
+    <path d="M115 131v-32a19 19 0 0 1 19-19h285a18 18 0 0 1 18 19v32Z" fill="#11836e"/>
+    <path d="M115 131h322" stroke="#1b584a" stroke-width="3"/>
+    <g fill="#ffcb6b" stroke="#1b584a" stroke-width="3"><rect x="173" y="60" width="14" height="42" rx="7"/><rect x="365" y="60" width="14" height="42" rx="7"/></g>
+    <g transform="translate(141 157)"><use href="#week"/><use href="#week" y="38"/><use href="#week" y="76"/><use href="#week" y="114"/></g>
+    <g stroke-width="10" stroke-linecap="round"><path d="M186 157h17m65 0h17m-140 38h17m147 0h17m-140 76h17" stroke="#74c6af"/><path d="M350 157h17m-140 38h17m65 76h17" stroke="#ffbf5b"/></g>
+    <circle cx="277" cy="231" r="23" fill="#ffe8ad"/>
+    <text x="277" y="240" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#173f37" text-anchor="middle">18</text>
+    <path d="M277 202c-41 2-43 57 0 57 39 0 42-53 5-56" stroke="#e48438" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(10 426 265)"><rect x="366" y="213" width="115" height="115" rx="18" fill="#176355"/><rect x="361" y="206" width="115" height="115" rx="18" fill="#ffd476" stroke="#175c4f" stroke-width="3"/><path d="m390 264 19 18 39-43" stroke="#175c4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <use href="#spark" x="80" y="111"/><use href="#spark" x="483" y="164"/><use href="#spark" transform="translate(107 73) scale(.55)"/>
+</svg>

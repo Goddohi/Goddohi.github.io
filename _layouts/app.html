@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{% assign app = site.data.apps[page.app_id] %}
+{% assign related = site.posts | where: "app_id", page.app_id %}
+<article class="product">
+  <a class="back" href="{{ '/' | relative_url }}">← 앱 목록</a>
+  <header class="product-head">
+    <img class="app-icon" src="{{ app.icon | relative_url }}" alt="" width="80" height="80">
+    <div>
+      <h1>{{ app.name | escape }}</h1>
+      <p class="meta">{{ app.platform | escape }} · 최신 버전 {{ app.version | escape }}</p>
+    </div>
+    <a class="btn primary" href="{{ app.download | escape }}">Microsoft Store에서 받기 <span aria-hidden="true">↗</span></a>
+  </header>
+  <p class="lead">{{ app.summary | escape }}</p>
+  <p class="store-name">Store 등록 이름은 <b>{{ app.store_name | escape }}</b>입니다. {{ app.notice | escape }}</p>
+  <div class="resources">
+    {% for link in app.links %}
+      {% if link[1].post_only %}{% continue %}{% endif %}
+      {% assign first_char = link[1].url | slice: 0 %}
+      {% if first_char == "/" %}
+      <a href="{{ link[1].url | relative_url }}">{{ link[1].label | escape }} <span aria-hidden="true">↗</span></a>
+      {% else %}
+      <a href="{{ link[1].url | escape }}">{{ link[1].label | escape }} <span aria-hidden="true">↗</span></a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <section>
+    <h2>주요 기능</h2>
+    <ul>{% for feature in app.features %}<li>{{ feature | escape }}</li>{% endfor %}</ul>
+  </section>
+  <section>
+    <h2>앱 화면</h2>
+    <div class="gallery">
+      {% for shot in app.screens %}
+      {% if shot.viewer_only %}
+      <a data-shot="{{ shot.caption | escape }}" href="{{ shot.src | relative_url }}" hidden></a>
+      {% else %}
+      <figure>
+        <a href="{{ shot.src | relative_url }}"><img src="{{ shot.src | relative_url }}" alt="{{ shot.caption | escape }}" loading="lazy"></a>
+        <figcaption>{{ shot.caption | escape }}</figcaption>
+      </figure>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% if related.size > 0 %}
+  <section class="news">
+    <h2>관련 소식</h2>
+    <ul>
+      {% for item in related %}
+      <li>
+        <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+        <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%Y. %m. %d" }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</article>
