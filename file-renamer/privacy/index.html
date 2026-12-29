@@ -1,22 +1,27 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-theme="a">
 <head>
+<script>try{var t=localStorage.getItem('dohi-theme');if(t==='a'||t==='b')document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="개인정보 처리 안내 — File Renamer by Dohi">
 <title>개인정보 처리 안내 | File Renamer</title>
 <link rel="icon" href="/assets/favicon-32.png" type="image/png">
 <meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="/assets/theme.css">
+<link rel="stylesheet" href="/assets/guide.css">
 <link rel="stylesheet" href="../style.css">
+<script src="/assets/theme-toggle.js" defer></script>
 </head>
-<body>
+<body data-accent="file-renamer">
 <header>
 <nav class="wrap" aria-label="File Renamer 메뉴">
   <a class="back" href="/">← 앱 모음</a>
   <a class="brand" href="/file-renamer/"><img class="app-icon" src="/assets/file-renamer/icon.png" alt="" width="32" height="32">File Renamer</a>
   <a href="/file-renamer/support/">사용 도움말 · 문의</a>
   <a href="/file-renamer/privacy/" aria-current="page">개인정보 안내</a>
+  <button class="theme-toggle" type="button" aria-pressed="false" aria-label="색 테마 바꾸기"><span class="theme-toggle-swatch" aria-hidden="true"></span><span class="theme-toggle-text">테마</span></button>
 </nav>
 </header>
 <main class="wrap">
