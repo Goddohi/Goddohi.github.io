@@ -2,6 +2,36 @@
 
 GitHub Pages 기본 Jekyll 환경에서 실행합니다. 별도 프런트엔드 빌드나 사용자 정의 플러그인은 없습니다.
 
+디자인 규칙은 [`BRAND.md`](BRAND.md), 작업 표준은 [`AGENTS.md`](AGENTS.md)에 있습니다. Claude Code는 `CLAUDE.md`를 통해, Codex는 `AGENTS.md`를 직접 읽어서 새 세션에서도 같은 기준으로 작업합니다.
+
+## 디자인 바로 고치기
+
+색과 글꼴은 `assets/theme.css` 한 파일에서만 바꿉니다. 값을 바꾼 뒤에는 `BRAND.md` 색 표도 같은 값으로 맞춰 주세요.
+
+| 바꾸고 싶은 것 | 파일 · 위치 |
+|---|---|
+| 바탕색, 글자색, 주황 강조색 (테마 A 라이트) | `assets/theme.css` 맨 위 `:root, [data-theme="a"]` 블록 (`--paper`, `--ink`, `--accent-text` …) |
+| 테마 B 색 | 같은 파일 `[data-theme="b"]` 블록 |
+| 다크 모드 색 | 같은 파일 `@media (prefers-color-scheme: dark)` 안의 두 블록 |
+| 홈 첫 화면 띠 색 | 각 테마 블록의 `--band-bg`, `--band-ink` |
+| 앱 페이지 파랑 | 같은 파일 `body[data-accent="duty-setter"]`, `body[data-accent="file-renamer"]` |
+| 글꼴, 모서리 둥글기, 그림자 | 같은 파일 `/* Theme-independent tokens. */` 아래 `--font`, `--radius-card`, `--radius-btn`, `--shadow-card` |
+| 홈 인사말·소개 문장·버튼 | `index.html` 맨 위 `<section class="hero">` |
+| 카드, 버튼, 목록 모양 | `assets/style.css` (색은 `var(--토큰)`으로만 지정) |
+| 앱 안내 페이지 모양 | `assets/guide.css` |
+| 기본 테마(A/B) | `_layouts/default.html`, `tags/index.html`, 독립 안내 페이지 6쪽(`duty-setter/**`, `file-renamer/**`)의 `<html data-theme="a">` |
+
+고친 뒤 확인하는 방법:
+
+```sh
+cd tools/preview
+npm install        # 처음 한 번 (브라우저 설치: npx playwright install chromium)
+node serve.mjs     # 먼저 node render.mjs, 그다음 http://127.0.0.1:4000 에서 보기
+npm run check      # 14쪽 × 4가지 폭 × 라이트/다크 캡처와 링크 검사 → _preview/captures/check/
+```
+
+색 조합은 글자와 바탕의 명도 대비가 4.5:1 이상이어야 합니다. 실제 빌드 성공 여부는 푸시 후 GitHub Pages에서 확인됩니다.
+
 ## 앱 추가
 
 1. `_data/apps.yml`에서 기존 앱 블록을 복사합니다. 소문자 영문과 숫자, 하이픈으로 고유한 키를 정하세요. 예를 들어 `my-tool`은 `/apps/my-tool/`과 글의 `app_id`에 쓰입니다. 파일에 적은 순서대로 홈에 표시됩니다.

@@ -1,0 +1,19 @@
+{
+  "name": "dohi-site-preview",
+  "private": true,
+  "type": "module",
+  "description": "Local preview and checks for the Dohi Jekyll site (approximate Jekyll render; real build = GitHub Pages).",
+  "scripts": {
+    "render": "node render.mjs",
+    "capture": "node capture.mjs",
+    "links": "node links.mjs",
+    "serve": "node serve.mjs",
+    "check": "node render.mjs && node capture.mjs --label check && node links.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^5.6.2",
+    "liquidjs": "^10.31.2",
+    "markdown-it": "^15.2.2",
+    "playwright": "^1.66.1"
+  }
+}
