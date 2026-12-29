@@ -1,27 +1,109 @@
-/* Common foundation for the Jekyll pages and the static product guide. */
-:root {
+/* Common foundation for the Jekyll pages and the static product guides.
+   Color tokens must match the tables in BRAND.md.
+   Theme A (default) = cream paper + orange, theme B = beige paper + dark brown band. */
+:root, [data-theme="a"] {
   color-scheme: light dark;
-  --paper: #fff;
-  --surface: #fff;
-  --fill: #f5f5f7;
-  --ink: #1d1d1f;
-  --muted: #6e6e73;
-  --line: #d2d2d7;
-  --accent: #0071e3;
-  --on-accent: #fff;
-  --gutter: clamp(18px, 5vw, 60px);
+  --paper: #FBF4E6;
+  --surface: #FFFBF3;
+  --fill: #F2E7D0;
+  --ink: #3A281A;
+  --muted: #6B5744;
+  --line: #DFCFB1;
+  --accent-brand: #EE9A3E;
+  --accent-text: #A34A0C;
+  --on-accent: #FFF9EE;
+  --band-bg: #F7E2BF;
+  --band-ink: #3A281A;
+  --band-muted: #5E4A37;
+  --band-line: #E6C99A;
+  --band-accent: #A34A0C;
+  --band-on-accent: #FFF9EE;
+  --shadow-card: 0 1px 0 rgba(58,40,26,.06), 0 8px 24px -12px rgba(58,40,26,.28);
+  --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EE9A3E' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+[data-theme="b"] {
+  --paper: #F2E7D0;
+  --surface: #FBF5E8;
+  --fill: #E7D8BA;
+  --ink: #2E1F15;
+  --muted: #5F4A37;
+  --line: #D3BF9A;
+  --accent-brand: #EE9A3E;
+  --accent-text: #8F3E08;
+  --on-accent: #FFF7EA;
+  --band-bg: #3A281A;
+  --band-ink: #FBF4E6;
+  --band-muted: #E2D1B2;
+  --band-line: #5A4331;
+  --band-accent: #F2A24A;
+  --band-on-accent: #2A1C12;
+  --shadow-card: 0 1px 0 rgba(46,31,21,.08), 0 10px 26px -14px rgba(46,31,21,.34);
+  --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EE9A3E' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #000;
-    --surface: #1c1c1e;
-    --fill: #1c1c1e;
-    --ink: #f5f5f7;
-    --muted: #a1a1a6;
-    --line: #38383a;
-    --accent: #2997ff;
-    --on-accent: #000;
+  :root, [data-theme="a"] {
+    --paper: #241912;
+    --surface: #30231A;
+    --fill: #3B2C20;
+    --ink: #F5EAD8;
+    --muted: #C2AB8E;
+    --line: #4C3A2B;
+    --accent-brand: #F2A24A;
+    --accent-text: #F2A24A;
+    --on-accent: #241912;
+    --band-bg: #30231A;
+    --band-ink: #F5EAD8;
+    --band-muted: #C2AB8E;
+    --band-line: #4C3A2B;
+    --band-accent: #F2A24A;
+    --band-on-accent: #241912;
+    --shadow-card: 0 1px 0 rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+    --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23F2A24A' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
   }
+  [data-theme="b"] {
+    --paper: #1A120D;
+    --surface: #261B14;
+    --fill: #32251B;
+    --ink: #F2E4CC;
+    --muted: #BEA584;
+    --line: #453427;
+    --accent-brand: #EDA457;
+    --accent-text: #EDA457;
+    --on-accent: #1A120D;
+    --band-bg: #2E2118;
+    --band-ink: #F2E4CC;
+    --band-muted: #CDB696;
+    --band-line: #4A3829;
+    --band-accent: #EDA457;
+    --band-on-accent: #1A120D;
+    --shadow-card: 0 1px 0 rgba(0,0,0,.45), 0 10px 26px -14px rgba(0,0,0,.7);
+    --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EDA457' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+}
+
+/* Theme-independent tokens. */
+:root {
+  --font: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+  --radius-card: 18px;
+  --radius-btn: 999px;
+  --viewer-bg: #1C140E;
+  --viewer-line: #4A392B;
+  --viewer-accent: #F2A24A;
+  --viewer-ink: #F5EAD8;
+  --viewer-glass: rgb(28 20 14 / 80%);
+  --viewer-scrim: rgb(0 0 0 / 65%);
+  --gutter: clamp(18px, 5vw, 60px);
+  --main-top: clamp(36px, 5vw, 66px);
+}
+/* Re-declared on body so app overrides of --accent-text reach the alias. */
+:root, body { --accent: var(--accent-text); }
+
+/* App pages: only the text accent and its contrast pair change (both themes). */
+body[data-accent="duty-setter"] { --accent-text: #2447B8; --on-accent: #FFFFFF; }
+body[data-accent="file-renamer"] { --accent-text: #0858B8; --on-accent: #FFFFFF; }
+@media (prefers-color-scheme: dark) {
+  body[data-accent="duty-setter"] { --accent-text: #8FA8FF; --on-accent: #14183A; }
+  body[data-accent="file-renamer"] { --accent-text: #6DB1FF; --on-accent: #0C1B33; }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -30,13 +112,13 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 1.0625rem/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font: 1.0625rem/1.75 var(--font);
   letter-spacing: -.018em;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
-h1, h2, h3 { line-height: 1.4; font-weight: 720; letter-spacing: -.04em; text-wrap: balance; }
+h1, h2, h3 { line-height: 1.38; font-weight: 750; letter-spacing: -.04em; text-wrap: balance; }
 h1 { font-size: clamp(2rem, 4.1vw, 3.125rem); }
 h2 { font-size: clamp(1.45rem, 2.6vw, 2rem); }
 h3 { font-size: 1.2rem; }
@@ -45,27 +127,71 @@ a:hover { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 img { display: block; height: auto; max-width: 100%; }
 svg { flex: none; }
-.app-icon { flex: none; aspect-ratio: 1; background: #fff; border-radius: 23%; }
+.app-icon { flex: none; aspect-ratio: 1; background: #fff; border-radius: 23%; box-shadow: 0 0 0 1px var(--line); }
 .wrap { width: min(1104px, 100% - 2 * var(--gutter)); margin-inline: auto; }
-main { padding-block: clamp(36px, 5vw, 66px) clamp(64px, 8vw, 108px); min-height: calc(100vh - 170px); }
-.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.55rem; font-weight: 730; line-height: 1.2; letter-spacing: -.045em; }
+main { padding-block: var(--main-top) clamp(64px, 8vw, 108px); min-height: calc(100vh - 170px); }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.5rem; font-weight: 780; line-height: 1.2; letter-spacing: -.045em; }
 .brand:hover { color: var(--ink); }
-footer { padding-block: 24px 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
-.back { color: var(--accent); font-size: .95rem; font-weight: 600; }
+footer { padding-block: 24px 36px; border-top: 2px dashed var(--line); color: var(--muted); font-size: .875rem; }
+.back { color: var(--accent); font-size: .95rem; font-weight: 650; }
 .lead { font-size: clamp(1.18rem, 2vw, 1.45rem); line-height: 1.55; letter-spacing: -.028em; }
 figure img { border: 1px solid var(--line); width: 100%; border-radius: 14px; }
 figcaption { margin-top: 12px; color: var(--muted); font-size: .925rem; line-height: 1.62; }
 code, pre { font: .91em/1.65 ui-monospace, Consolas, "Malgun Gothic", monospace; background: var(--fill); }
 code { padding: .1em .35em; border-radius: 5px; }
 button, input { font: inherit; letter-spacing: inherit; border: 0; padding: 0; background: none; color: inherit; }
-button, .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; line-height: 1.35; font-weight: 600; cursor: pointer; }
-.btn { background: var(--fill); padding: 12px 22px; min-height: 46px; font-size: 1rem; border-radius: 999px; }
-.btn:hover, .back:hover, footer a:hover { text-decoration: underline; }
-.primary, .primary:hover, button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+button, .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; line-height: 1.35; font-weight: 650; cursor: pointer; }
+.btn { background: var(--fill); border: 1px solid var(--line); padding: 11px 22px; min-height: 46px; font-size: 1rem; border-radius: var(--radius-btn); }
+.btn:hover { border-color: var(--accent-brand); color: var(--ink); }
+.back:hover, footer a:hover { text-decoration: underline; }
+.primary, .primary:hover { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+.primary:hover { filter: brightness(1.08); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.crayon { background: var(--crayon) 0 100% / 100% .35em no-repeat; padding-bottom: .08em; }
+
+/* Color theme toggle (header, all pages). Hidden until theme-toggle.js runs. */
+.theme-toggle {
+  gap: 7px;
+  min-height: 36px;
+  padding: 5px 13px 5px 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-btn);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: .86rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.theme-toggle:not([data-ready]) { visibility: hidden; }
+.theme-toggle:hover { color: var(--ink); border-color: var(--accent-brand); }
+.theme-toggle-swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FBF4E6 0 50%, #EE9A3E 50%);
+  box-shadow: inset 0 0 0 1px rgba(58,40,26,.25);
+}
+[data-theme="b"] .theme-toggle-swatch { background: linear-gradient(135deg, #F2E7D0 0 50%, #3A281A 50%); }
+@media (prefers-color-scheme: dark) {
+  .theme-toggle-swatch { background: linear-gradient(135deg, #241912 0 50%, #F2A24A 50%); box-shadow: inset 0 0 0 1px rgba(245,234,216,.3); }
+  [data-theme="b"] .theme-toggle-swatch { background: linear-gradient(135deg, #1A120D 0 50%, #EDA457 50%); }
+}
+
 @media (max-width: 680px) {
   body { font-size: 1rem; }
   .brand { font-size: 1.25rem; gap: 7px; }
-  .btn { padding: 11px 17px; font-size: .96rem; }
+  .btn { padding: 10px 17px; font-size: .96rem; }
   figure img { border-radius: 12px; }
+  .theme-toggle { padding: 4px; min-height: 34px; }
+  .theme-toggle-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+/* Print: always dark ink on white paper, whatever theme or OS dark mode is active. */
+@media print {
+  :root, [data-theme="a"], [data-theme="b"], body[data-accent] {
+    color-scheme: light;
+    --paper: #FFFFFF; --surface: #FFFFFF; --fill: #F3F3F3;
+    --ink: #000000; --muted: #333333; --line: #BBBBBB;
+    --accent-text: #000000; --on-accent: #FFFFFF;
+  }
 }

@@ -5,12 +5,18 @@ permalink: /about/
 description: Dohi가 만든 앱과 새 소식을 소개합니다.
 ---
 <article class="article about">
-  <img class="avatar" src="{{ '/assets/dohi.jpg' | relative_url }}" width="92" height="92" alt="Dohi 프로필">
-  <h1>안녕하세요, Dohi입니다.</h1>
+  <header class="about-head">
+    <div class="hero-art"><img src="{{ '/assets/dohi.jpg' | relative_url }}" width="168" height="168" alt="Dohi 프로필: 크레용으로 그린 강아지"></div>
+    <div>
+      <p class="eyebrow">Windows 앱 만드는 개발자</p>
+      <h1>안녕하세요, <span class="crayon">Dohi</span>입니다.</h1>
+      <p>작고 믿을 수 있는 업무용 앱을 만들어요.</p>
+    </div>
+  </header>
   <div class="prose">
     <p>매달 당직표를 다시 짜는 일, 쌓인 파일의 이름을 하나씩 고치는 일처럼 반복해서 손으로 하던 일을 조금 더 편하게 만드는 앱을 개발합니다.</p>
     <h2>만든 앱</h2>
-    <ul>{% for entry in site.data.apps %}<li><a href="{{ '/apps/' | append: entry[0] | append: '/' | relative_url }}">{{ entry[1].name | escape }}</a> · {{ entry[1].summary | escape }}</li>{% endfor %}</ul>
+    <ul class="about-apps">{% for entry in site.data.apps %}<li><a href="{{ '/apps/' | append: entry[0] | append: '/' | relative_url }}"><img class="app-icon" src="{{ entry[1].icon | relative_url }}" width="48" height="48" alt=""><b>{{ entry[1].name | escape }}</b><span>{{ entry[1].summary | escape }}</span></a></li>{% endfor %}</ul>
     <h2>새 소식 받아보기</h2>
     <p><a href="{{ '/news/' | relative_url }}">출시·업데이트 소식</a>을 모아 봅니다. 피드 리더에 페이지 하단의 RSS 구독 주소를 추가해도 새 글을 받아볼 수 있어요.</p>
   </div>
