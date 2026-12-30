@@ -8,7 +8,7 @@ import { startServer } from './serve.mjs';
 const a = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
 const REPO = REPO_ROOT;
 const label = a('--label', 'run');
-const pages = a('--pages', '/,/apps/duty-setter/,/apps/file-renamer/,/news/,/tags/,/about/,/posts/file-renamer/,/posts/duty-setter-2-2-0/,/file-renamer/,/file-renamer/support/,/file-renamer/privacy/,/duty-setter/,/duty-setter/support/,/duty-setter/privacy/').split(',');
+const pages = a('--pages', '/,/apps/duty-setter/,/apps/file-renamer/,/news/,/tags/,/about/,/posts/file-renamer/,/posts/duty-setter-2-2-0/,/posts/duty-setter-2-3-0/,/file-renamer/,/file-renamer/support/,/file-renamer/privacy/,/duty-setter/,/duty-setter/support/,/duty-setter/privacy/').split(',');
 const widths = a('--widths', '360,390,1024,1440').split(',').map(Number);
 const site = path.resolve(a('--site', `${REPO}/_preview/site`));
 const outDir = path.resolve(a('--out', `${REPO}/_preview/captures`), label);

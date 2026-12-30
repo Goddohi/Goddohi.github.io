@@ -12,6 +12,7 @@ GitHub Pages 기본 Jekyll 환경에서 실행합니다. 별도 프런트엔드 
 |---|---|
 | 바탕색, 글자색, 주황 강조색 (테마 A 라이트) | `assets/theme.css` 맨 위 `:root, [data-theme="a"]` 블록 (`--paper`, `--ink`, `--accent-text` …) |
 | 테마 B 색 | 같은 파일 `[data-theme="b"]` 블록 |
+| 테마 C(화이트) 색 | 같은 파일 `[data-theme="c"]` 블록 |
 | 다크 모드 색 | 같은 파일 `@media (prefers-color-scheme: dark)` 안의 두 블록 |
 | 홈 첫 화면 띠 색 | 각 테마 블록의 `--band-bg`, `--band-ink` |
 | 앱 페이지 파랑 | 같은 파일 `body[data-accent="duty-setter"]`, `body[data-accent="file-renamer"]` |
@@ -19,7 +20,7 @@ GitHub Pages 기본 Jekyll 환경에서 실행합니다. 별도 프런트엔드 
 | 홈 인사말·소개 문장·버튼 | `index.html` 맨 위 `<section class="hero">` |
 | 카드, 버튼, 목록 모양 | `assets/style.css` (색은 `var(--토큰)`으로만 지정) |
 | 앱 안내 페이지 모양 | `assets/guide.css` |
-| 기본 테마(A/B) | `_layouts/default.html`, `tags/index.html`, 독립 안내 페이지 6쪽(`duty-setter/**`, `file-renamer/**`)의 `<html data-theme="a">` |
+| 기본 테마(A/B/C) | `_layouts/default.html`, `tags/index.html`, 독립 안내 페이지 6쪽(`duty-setter/**`, `file-renamer/**`)의 `<html data-theme="a">` |
 
 고친 뒤 확인하는 방법:
 

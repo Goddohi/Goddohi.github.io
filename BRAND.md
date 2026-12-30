@@ -17,28 +17,28 @@
 
 ## 색
 
-토큰은 `assets/theme.css`의 CSS 변수와 같은 이름이에요. 색 테마는 두 가지예요. **A 크림지+주황**(기본)과 **B 베이지+진갈색**이고, 각각 라이트·다크가 있어요. 다크는 진한 갈색 바탕의 따뜻한 테마예요.
+토큰은 `assets/theme.css`의 CSS 변수와 같은 이름이에요. 색 테마는 세 가지예요. **A 크림지+주황**(기본), **B 베이지+진갈색**, **C 화이트**(흰 종이+무채색 글자, 강조는 같은 주황)이고, 각각 라이트·다크가 있어요. A·B의 다크는 진한 갈색 바탕의 따뜻한 테마예요.
 
-| token | A light | A dark | B light | B dark | 용도 |
-|---|---|---|---|---|---|
-| --paper | #FBF4E6 | #241912 | #F2E7D0 | #1A120D | 페이지 바탕(크림지·베이지 / 진한 갈색) |
-| --surface | #FFFBF3 | #30231A | #FBF5E8 | #261B14 | 카드·패널 바탕 |
-| --fill | #F2E7D0 | #3B2C20 | #E7D8BA | #32251B | 입력창·칩·코드 배경 |
-| --ink | #3A281A | #F5EAD8 | #2E1F15 | #F2E4CC | 본문 글자(갈색 잉크) |
-| --muted | #6B5744 | #C2AB8E | #5F4A37 | #BEA584 | 보조 글자 |
-| --line | #DFCFB1 | #4C3A2B | #D3BF9A | #453427 | 구분선·테두리 |
-| --accent-brand | #EE9A3E | #F2A24A | #EE9A3E | #EDA457 | 장식용 주황(강아지 볼, 크레용 밑줄). 글자에는 쓰지 않아요 |
-| --accent-text | #A34A0C | #F2A24A | #8F3E08 | #EDA457 | 링크·버튼 글자용 진한 주황 |
-| --on-accent | #FFF9EE | #241912 | #FFF7EA | #1A120D | 채워진 강조색 위의 글자 |
-| --accent | var(--accent-text) | var(--accent-text) | var(--accent-text) | var(--accent-text) | 기존 CSS용 별칭(`--accent-text`와 같아요) |
-| --band-bg | #F7E2BF | #30231A | #3A281A | #2E2118 | 홈 히어로 띠 바탕 |
-| --band-ink | #3A281A | #F5EAD8 | #FBF4E6 | #F2E4CC | 띠 위 제목·글자 |
-| --band-muted | #5E4A37 | #C2AB8E | #E2D1B2 | #CDB696 | 띠 위 보조 글자 |
-| --band-line | #E6C99A | #4C3A2B | #5A4331 | #4A3829 | 띠 위 구분선 |
-| --band-accent | #A34A0C | #F2A24A | #F2A24A | #EDA457 | 띠 위 주 버튼 바탕 |
-| --band-on-accent | #FFF9EE | #241912 | #2A1C12 | #1A120D | 띠 위 주 버튼 글자 |
+| token | A light | A dark | B light | B dark | C light | C dark | 용도 |
+|---|---|---|---|---|---|---|---|
+| --paper | #FBF4E6 | #241912 | #F2E7D0 | #1A120D | #FFFFFF | #121214 | 페이지 바탕(크림지·베이지 / 진한 갈색) |
+| --surface | #FFFBF3 | #30231A | #FBF5E8 | #261B14 | #FFFFFF | #1C1C1F | 카드·패널 바탕 |
+| --fill | #F2E7D0 | #3B2C20 | #E7D8BA | #32251B | #F2F2F4 | #26262A | 입력창·칩·코드 배경 |
+| --ink | #3A281A | #F5EAD8 | #2E1F15 | #F2E4CC | #1F1F22 | #F2F2F3 | 본문 글자(갈색 잉크) |
+| --muted | #6B5744 | #C2AB8E | #5F4A37 | #BEA584 | #5B5B63 | #A9A9B1 | 보조 글자 |
+| --line | #DFCFB1 | #4C3A2B | #D3BF9A | #453427 | #E2E2E6 | #34343A | 구분선·테두리 |
+| --accent-brand | #EE9A3E | #F2A24A | #EE9A3E | #EDA457 | #EE9A3E | #F2A24A | 장식용 주황(강아지 볼, 크레용 밑줄). 글자에는 쓰지 않아요 |
+| --accent-text | #A34A0C | #F2A24A | #8F3E08 | #EDA457 | #A34A0C | #F2A24A | 링크·버튼 글자용 진한 주황 |
+| --on-accent | #FFF9EE | #241912 | #FFF7EA | #1A120D | #FFFFFF | #121214 | 채워진 강조색 위의 글자 |
+| --accent | var(--accent-text) | var(--accent-text) | var(--accent-text) | var(--accent-text) | var(--accent-text) | var(--accent-text) | 기존 CSS용 별칭(`--accent-text`와 같아요) |
+| --band-bg | #F7E2BF | #30231A | #3A281A | #2E2118 | #F6F6F8 | #1C1C1F | 홈 히어로 띠 바탕 |
+| --band-ink | #3A281A | #F5EAD8 | #FBF4E6 | #F2E4CC | #1F1F22 | #F2F2F3 | 띠 위 제목·글자 |
+| --band-muted | #5E4A37 | #C2AB8E | #E2D1B2 | #CDB696 | #55555C | #A9A9B1 | 띠 위 보조 글자 |
+| --band-line | #E6C99A | #4C3A2B | #5A4331 | #4A3829 | #E2E2E6 | #34343A | 띠 위 구분선 |
+| --band-accent | #A34A0C | #F2A24A | #F2A24A | #EDA457 | #A34A0C | #F2A24A | 띠 위 주 버튼 바탕 |
+| --band-on-accent | #FFF9EE | #241912 | #2A1C12 | #1A120D | #FFFFFF | #121214 | 띠 위 주 버튼 글자 |
 
-B는 A보다 한 단계 짙은 베이지 종이에, 홈 히어로를 진갈색 띠로 깔아요. 레이아웃·글꼴·캐릭터 규칙은 두 테마가 같아요.
+B는 A보다 한 단계 짙은 베이지 종이에, 홈 히어로를 진갈색 띠로 깔아요. C는 갈색 기운을 뺀 흰 바탕·회색 글자이고, 다크는 갈색이 아닌 무채색 검정이에요. 레이아웃·글꼴·캐릭터 규칙은 두 테마가 같아요.
 
 마스코트에서 뽑은 기준색은 얼굴 `#E8C878`, 볼 `#E89848`, 크레용 눈 `#483818`, 혀 `#F84808`이에요. 대비 측정 결과는 `.omc/research/contrast-report.md`에 있어요.
 
@@ -47,7 +47,7 @@ B는 A보다 한 단계 짙은 베이지 종이에, 홈 히어로를 진갈색 �
 앱 상세·안내 페이지에서는 `body[data-accent="앱 id"]`가 `--accent-text`와 `--on-accent`만 덮어써요(테마 A·B 공통). `--accent-brand`는 그대로 주황이에요.
 
 | 앱(data-accent) | light --accent-text | light --on-accent | dark --accent-text | dark --on-accent | 출처 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|
 | duty-setter | #2447B8 | #FFFFFF | #8FA8FF | #14183A | 앱 토큰 `UiV2Tokens.xaml` |
 | file-renamer | #0858B8 | #FFFFFF | #6DB1FF | #0C1B33 | `assets/file-renamer/icon.png` 실측 |
 
@@ -68,12 +68,12 @@ B는 A보다 한 단계 짙은 베이지 종이에, 홈 히어로를 진갈색 �
 
 ## 테마 전환
 
-- 헤더 메뉴 끝의 `.theme-toggle` 버튼(`aria-label="색 테마 바꾸기"`)으로 A와 B를 오가요. 눌림(`aria-pressed="true"`)이 테마 B예요.
-- 선택은 이 브라우저의 `localStorage`(`dohi-theme` = `a`|`b`)에만 저장해요. 외부로 보내지 않아요.
+- 헤더 메뉴 끝의 `.theme-toggle` 버튼을 누를 때마다 A(크림) → B(베이지) → C(화이트) → A 순서로 바뀌어요. 버튼 글자는 지금 테마 이름이고, `aria-label`이 지금 테마와 다음 테마를 알려 줘요.
+- 선택은 이 브라우저의 `localStorage`(`dohi-theme` = `a`|`b`|`c`)에만 저장해요. 외부로 보내지 않아요.
 - `<html data-theme="a">`가 기본이고, `<head>` 맨 앞 인라인 스크립트가 저장된 값을 먼저 적용해 첫 화면 깜박임을 막아요.
 - 스크립트는 `/assets/theme-toggle.js`(defer)예요. 자바스크립트가 꺼져 있으면 버튼은 숨고 테마 A로 보여요.
 - 라이트·다크는 기기 설정(`prefers-color-scheme`)을 따라요. 테마 버튼은 색 묶음만 바꿔요.
-- 새 테마 토큰을 추가할 때는 네 조합(A/B × 라이트/다크) 모두 대비 4.5:1 이상인지 확인해요.
+- 새 테마 토큰을 추가할 때는 여섯 조합(A/B/C × 라이트/다크) 모두 대비 4.5:1 이상인지 확인해요.
 
 ## 글꼴
 

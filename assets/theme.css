@@ -1,6 +1,7 @@
 /* Common foundation for the Jekyll pages and the static product guides.
    Color tokens must match the tables in BRAND.md.
-   Theme A (default) = cream paper + orange, theme B = beige paper + dark brown band. */
+   Theme A (default) = cream paper + orange, theme B = beige paper + dark brown band,
+   theme C = white paper + neutral gray ink. */
 :root, [data-theme="a"] {
   color-scheme: light dark;
   --paper: #FBF4E6;
@@ -38,6 +39,25 @@
   --band-accent: #F2A24A;
   --band-on-accent: #2A1C12;
   --shadow-card: 0 1px 0 rgba(46,31,21,.08), 0 10px 26px -14px rgba(46,31,21,.34);
+  --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EE9A3E' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+[data-theme="c"] {
+  --paper: #FFFFFF;
+  --surface: #FFFFFF;
+  --fill: #F2F2F4;
+  --ink: #1F1F22;
+  --muted: #5B5B63;
+  --line: #E2E2E6;
+  --accent-brand: #EE9A3E;
+  --accent-text: #A34A0C;
+  --on-accent: #FFFFFF;
+  --band-bg: #F6F6F8;
+  --band-ink: #1F1F22;
+  --band-muted: #55555C;
+  --band-line: #E2E2E6;
+  --band-accent: #A34A0C;
+  --band-on-accent: #FFFFFF;
+  --shadow-card: 0 1px 0 rgba(0,0,0,.04), 0 8px 24px -14px rgba(0,0,0,.22);
   --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EE9A3E' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme: dark) {
@@ -78,6 +98,25 @@
     --band-on-accent: #1A120D;
     --shadow-card: 0 1px 0 rgba(0,0,0,.45), 0 10px 26px -14px rgba(0,0,0,.7);
     --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23EDA457' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+  [data-theme="c"] {
+    --paper: #121214;
+    --surface: #1C1C1F;
+    --fill: #26262A;
+    --ink: #F2F2F3;
+    --muted: #A9A9B1;
+    --line: #34343A;
+    --accent-brand: #F2A24A;
+    --accent-text: #F2A24A;
+    --on-accent: #121214;
+    --band-bg: #1C1C1F;
+    --band-ink: #F2F2F3;
+    --band-muted: #A9A9B1;
+    --band-line: #34343A;
+    --band-accent: #F2A24A;
+    --band-on-accent: #121214;
+    --shadow-card: 0 1px 0 rgba(0,0,0,.5), 0 8px 24px -12px rgba(0,0,0,.7);
+    --crayon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M3 8c18-5 33 2 52-1s36-4 55 0 41 3 60-1 22-1 29 1' fill='none' stroke='%23F2A24A' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
   }
 }
 
@@ -127,7 +166,9 @@ a:hover { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 img { display: block; height: auto; max-width: 100%; }
 svg { flex: none; }
-.app-icon { flex: none; aspect-ratio: 1; background: #fff; border-radius: 23%; box-shadow: 0 0 0 1px var(--line); }
+.app-icon { flex: none; aspect-ratio: 1; background: var(--icon-tile, #FFFFFF); border-radius: 23%; box-shadow: 0 0 0 1px var(--line); }
+/* App icons that already fill their own tile: match the tile to the icon edge so no light rim shows. */
+.app-icon[src*="/duty-setter/icon"] { --icon-tile: #2447B8; box-shadow: none; }
 .wrap { width: min(1104px, 100% - 2 * var(--gutter)); margin-inline: auto; }
 main { padding-block: var(--main-top) clamp(64px, 8vw, 108px); min-height: calc(100vh - 170px); }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.5rem; font-weight: 780; line-height: 1.2; letter-spacing: -.045em; }
@@ -172,9 +213,11 @@ button, .btn { display: inline-flex; align-items: center; justify-content: cente
   box-shadow: inset 0 0 0 1px rgba(58,40,26,.25);
 }
 [data-theme="b"] .theme-toggle-swatch { background: linear-gradient(135deg, #F2E7D0 0 50%, #3A281A 50%); }
+[data-theme="c"] .theme-toggle-swatch { background: linear-gradient(135deg, #FFFFFF 0 50%, #1F1F22 50%); }
 @media (prefers-color-scheme: dark) {
   .theme-toggle-swatch { background: linear-gradient(135deg, #241912 0 50%, #F2A24A 50%); box-shadow: inset 0 0 0 1px rgba(245,234,216,.3); }
   [data-theme="b"] .theme-toggle-swatch { background: linear-gradient(135deg, #1A120D 0 50%, #EDA457 50%); }
+  [data-theme="c"] .theme-toggle-swatch { background: linear-gradient(135deg, #121214 0 50%, #F2F2F3 50%); }
 }
 
 @media (max-width: 680px) {
@@ -188,7 +231,7 @@ button, .btn { display: inline-flex; align-items: center; justify-content: cente
 
 /* Print: always dark ink on white paper, whatever theme or OS dark mode is active. */
 @media print {
-  :root, [data-theme="a"], [data-theme="b"], body[data-accent] {
+  :root, [data-theme="a"], [data-theme="b"], [data-theme="c"], body[data-accent] {
     color-scheme: light;
     --paper: #FFFFFF; --surface: #FFFFFF; --fill: #F3F3F3;
     --ink: #000000; --muted: #333333; --line: #BBBBBB;
