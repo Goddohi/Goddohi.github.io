@@ -15,6 +15,7 @@ duty-setter:
     home: { label: "DutySetter(근무표) 홈페이지", url: "/duty-setter/" }
     help: { label: "사용 도움말", url: "/duty-setter/support/" }
     privacy: { label: "개인정보 처리방침", url: "/duty-setter/privacy/" }
+    source: { label: "GitHub 저장소", url: "https://github.com/Goddohi/duty-setter" }
   features:
     - "근무 가능한 요일과 고정 담당자를 등록하고, 평일·토요일·휴일별 필요 인원을 정해 초안을 만듭니다."
     - "약속한 근무 칸을 확정한 뒤 나머지만 다시 배정합니다. 바뀌는 칸 수와 다음 달 차례를 저장 전에 비교할 수 있어요."
@@ -50,7 +51,7 @@ file-renamer:
     help: { label: "사용 도움말", url: "/file-renamer/support/" }
     privacy: { label: "개인정보 처리방침", url: "/file-renamer/privacy/" }
     tistory: { label: "티스토리 원문", url: "https://dohi-blog.tistory.com/369", post_only: true }
-    source: { label: "GitHub 소스 코드", url: "https://github.com/Goddohi/file-renamer-tool", post_only: true }
+    source: { label: "GitHub 저장소", url: "https://github.com/Goddohi/file-renamer-tool" }
   features:
     - "파일이나 폴더를 끌어다 놓고 여러 파일에 공통으로 들어간 문구를 찾아 바꾸거나 지웁니다."
     - "템플릿으로 날짜를 붙이고, 목록 순서대로 번호를 매기거나 영문 대소문자를 정리합니다."
